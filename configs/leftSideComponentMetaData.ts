@@ -4,6 +4,11 @@ export const basicComponents = [
     name: 'Buttons'
   },
   {
+    href: '/components/tooltip',
+    name: 'Tooltip',
+    new: true,
+  },
+  {
     href: '/components/magnetic-button',
     name: 'Magnetic Button',
     new: true
@@ -104,6 +109,12 @@ export const creativeComponents = [
   {
     href: '/components/floating-buttons',
     name: 'Floating Buttons',
+    component: 'creative',
+    new: true,
+  },
+  {
+    href: '/components/dock',
+    name: 'Dock',
     component: 'creative',
     new: true,
   },

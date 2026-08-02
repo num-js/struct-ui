@@ -70,6 +70,55 @@
       "type": "buttons"
     },
     {
+      "name": "Tooltip",
+      "componentArray": [
+        {
+          "componentName": "tooltip",
+          "filesrc": "components/tooltip/tooltip.tsx",
+          "iframeSrc": "live-components/tooltip",
+          "parentlink": "tooltip",
+          "parentName": "Tooltip"
+        },
+        {
+          "componentName": "tooltip-default",
+          "filesrc": "components/tooltip/tooltip-default.tsx",
+          "iframeSrc": "live-components/tooltip-default",
+          "parentlink": "tooltip",
+          "parentName": "Tooltip"
+        },
+        {
+          "componentName": "tooltip-variants",
+          "filesrc": "components/tooltip/tooltip-variants.tsx",
+          "iframeSrc": "live-components/tooltip-variants",
+          "parentlink": "tooltip",
+          "parentName": "Tooltip"
+        },
+        {
+          "componentName": "tooltip-white",
+          "filesrc": "components/tooltip/tooltip-white.tsx",
+          "iframeSrc": "live-components/tooltip-white",
+          "parentlink": "tooltip",
+          "parentName": "Tooltip"
+        },
+        {
+          "componentName": "tooltip-sides",
+          "filesrc": "components/tooltip/tooltip-sides.tsx",
+          "iframeSrc": "live-components/tooltip-sides",
+          "parentlink": "tooltip",
+          "parentName": "Tooltip"
+        },
+        {
+          "componentName": "tooltip-with-delay",
+          "filesrc": "components/tooltip/tooltip-with-delay.tsx",
+          "iframeSrc": "live-components/tooltip-with-delay",
+          "parentlink": "tooltip",
+          "parentName": "Tooltip"
+        }
+      ],
+      "type": "tooltip",
+      "new": true
+    },
+    {
       "name": "Magnetic Button",
       "componentArray": [
         {
@@ -1056,6 +1105,69 @@
           "iframeSrc": "live-components/floating-buttons-positions",
           "parentlink": "floating-buttons",
           "parentName": "Floating Buttons"
+        }
+      ],
+      "type": "creative",
+      "new": true
+    },
+    {
+      "name": "Dock",
+      "componentArray": [
+        {
+          "componentName": "dock",
+          "filesrc": "components/dock/dock.tsx",
+          "iframeSrc": "live-components/dock",
+          "parentlink": "dock",
+          "parentName": "Dock"
+        },
+        {
+          "componentName": "dock-default",
+          "filesrc": "components/dock/dock-default.tsx",
+          "iframeSrc": "live-components/dock-default",
+          "parentlink": "dock",
+          "parentName": "Dock"
+        },
+        {
+          "componentName": "dock-magnification",
+          "filesrc": "components/dock/dock-magnification.tsx",
+          "iframeSrc": "live-components/dock-magnification",
+          "parentlink": "dock",
+          "parentName": "Dock"
+        },
+        {
+          "componentName": "dock-variants",
+          "filesrc": "components/dock/dock-variants.tsx",
+          "iframeSrc": "live-components/dock-variants",
+          "parentlink": "dock",
+          "parentName": "Dock"
+        },
+        {
+          "componentName": "dock-sizes",
+          "filesrc": "components/dock/dock-sizes.tsx",
+          "iframeSrc": "live-components/dock-sizes",
+          "parentlink": "dock",
+          "parentName": "Dock"
+        },
+        {
+          "componentName": "dock-position",
+          "filesrc": "components/dock/dock-position.tsx",
+          "iframeSrc": "live-components/dock-position",
+          "parentlink": "dock",
+          "parentName": "Dock"
+        },
+        {
+          "componentName": "dock-navigation",
+          "filesrc": "components/dock/dock-navigation.tsx",
+          "iframeSrc": "live-components/dock-navigation",
+          "parentlink": "dock",
+          "parentName": "Dock"
+        },
+        {
+          "componentName": "dock-labels",
+          "filesrc": "components/dock/dock-labels.tsx",
+          "iframeSrc": "live-components/dock-labels",
+          "parentlink": "dock",
+          "parentName": "Dock"
         }
       ],
       "type": "creative",
